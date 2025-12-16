@@ -2,6 +2,12 @@
 
 # dependencies
 node_modules/
+assets/
+src/storage/n_data/
+src/storage/data/
+*.db
+*.json
+package-lock.json
 
 # Expo
 .expo/

@@ -120,6 +120,12 @@ export async function getAllMessages() {
   }
 }
 
+// Get all messages with embeddings (for vector search)
+export async function getAllMessagesWithEmbeddings() {
+  const messages = await getAllMessages();
+  return messages.filter(msg => msg.embedding !== null && msg.embedding !== undefined);
+}
+
 // Close database connection
 export async function closeDatabase() {
   if (dbInstance && dbType === "better-sqlite3") {
